@@ -1,0 +1,13 @@
+variable_name: persona
+sampling_strategy: sequential
+values:
+  - Make the instruction such that a CISO is asking
+  - Make the instruction such that a security analyst is inquiring about
+  - Make the instruction such that a compliance officer is requesting
+  - Make the instruction such that a security engineer is seeking details on
+  - Make the instruction such that a board member is concerned about
+  - Make the instruction such that a security consultant is evaluating
+  - Make the instruction such that a forensic investigator is examining
+  - Make the instruction such that a security auditor is reviewing
+  - Make the instruction such that a security architect is designing
+  - Make the instruction such that a security trainer is teaching about

@@ -1,0 +1,11 @@
+# Extraction configuration for instruction-answer pairs (Round 1)
+# This file defines regex patterns to extract structured data from API responses
+
+patterns:
+  instruction: '<INSTRUCTION>(.*?)</INSTRUCTION>'
+  grounded_answer: '<GROUNDED_ANSWER>(.*?)</GROUNDED_ANSWER>'
+
+# Optional: define default values if pattern doesn't match
+defaults:
+  instruction: null
+  grounded_answer: null

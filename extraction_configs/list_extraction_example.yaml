@@ -1,0 +1,16 @@
+# Extraction config for multiple Q&A pairs per response
+# This config demonstrates list extraction mode where one model response
+# can produce multiple output rows with compound IDs
+
+extraction_mode: list  # Enable list extraction mode (vs default single mode)
+item_pattern: '<ITEM>(.*?)</ITEM>'  # Regex to find each item block in the response
+
+# Patterns to extract from WITHIN each item block
+patterns:
+  question: '<QUESTION>(.*?)</QUESTION>'
+  answer: '<ANSWER>(.*?)</ANSWER>'
+  
+# Default values for missing fields
+defaults:
+  question: null
+  answer: null

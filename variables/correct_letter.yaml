@@ -1,0 +1,9 @@
+# Variable for controlling the correct answer position in MCQA generation
+# This ensures even distribution across A, B, C, D options
+description: "Controls which position (A, B, C, or D) should contain the correct answer"
+sampling_strategy: "sequential"
+values:
+  - "A"
+  - "B" 
+  - "C"
+  - "D"

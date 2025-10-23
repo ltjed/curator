@@ -1,0 +1,10 @@
+# Extraction configuration for Q&A augmentation with thinking
+# Extracts only the thinking process from model response
+
+patterns:
+  thinking: '<THINKING>(.*?)</THINKING>'
+
+defaults:
+  thinking: null
+
+# This config is used for augmenting Q&A pairs with natural thinking processes
