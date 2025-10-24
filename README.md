@@ -4,7 +4,7 @@ Transform raw data into structured training datasets using LLM APIs. Spec-driven
 
 ## What is this?
 
-A pipeline that takes **any data** (text, PDFs, JSON, parquet) and transforms it into training datasets through declarative YAML configs. Instead of writing custom code for each transformation, you write a config file that specifies what to extract and how to transform it.
+A pipeline that takes most data formats (text, JSON, parquet) and transforms it into training datasets through declarative YAML configs. Instead of writing custom code for each transformation, you write a config file (or just tell claude code what you want!) that specifies what to extract and how to transform it.
 
 **Key idea**: You provide raw data + extraction specs → LLM extracts faithfully → structured training data.
 
